@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxurious Homes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <img src="img/LOGO3.png" alt="Logo" class="logo">
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle">&#9776;</div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="img/background video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-content">
+            <p>Your journey to <h1><i>luxurious living</i></h1> starts here.</p>
+            <button>Get Started</button>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-content">
+            <div class="about-text">
+                <p class="section-label">GET TO KNOW US</p>
+                <h2>At Luxurious Homes, we believe that <em>every client</em> is <em>special</em>.</h2>
+                <p class="about-description">
+                    Ranked as the Top Real Estate Team, our founders have helped countless families 
+                    find their dream homes. We offer our clients several GUARANTEE programs that 
+                    eliminate the typical risks associated with buying or selling properties. 
+                    Get in touch today for amazing results!
+                </p>
+                <button class="schedule-btn" id="scheduleBtn">SCHEDULE NOW</button>
+            </div>
+            <div class="about-image">
+                <img src="img/couple's.jpg" alt="Founders of Luxurious Homes">
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="featured-properties">
+        <h2 class="featured-title">FEATURED</h2>
+        <div class="carousel-container">
+            <button class="carousel-btn prev" aria-label="Previous">&lt;</button>
+            
+            <div class="carousel-wrapper">
+                <div class="carousel-track">
+                    <div class="property-card">
+                        <img src="img/features1.jpg" alt="Luxury Property 1">
+                        <div class="property-info">
+                            <p class="property-location">Washington</p>
+                            <h3 class="property-address">3564 Alton Pl Nw</h3>
+                            <p class="property-details">7 Beds • 7 Baths • 8,182 Square Feet</p>
+                        </div>
+                    </div>
+                    
+                    <div class="property-card">
+                        <img src="img/features2.jpg" alt="Luxury Property 2">
+                        <div class="property-info">
+                            <p class="property-location">Arlington</p>
+                            <h3 class="property-address">536 N Highland St</h3>
+                            <p class="property-details">6 Beds • 7 Baths • 7,500 Square Feet</p>
+                        </div>
+                    </div>
+                    
+                    <div class="property-card">
+                        <img src="img/features3.jpg" alt="Luxury Property 3">
+                        <div class="property-info">
+                            <p class="property-location">McLean</p>
+                            <h3 class="property-address">1250 Estate Dr</h3>
+                            <p class="property-details">8 Beds • 9 Baths • 9,200 Square Feet</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="carousel-btn next" aria-label="Next">&gt;</button>
+        </div>
+        <div class="carousel-indicators">
+            <span class="indicator active"></span>
+            <span class="indicator"></span>
+            <span class="indicator"></span>
+        </div>
+    </section>
+
+    <section id="reviews" class="reviews">
+        <h2 class="reviews-title">CLIENT REVIEWS</h2>
+        
+        <div class="reviews-container">
+            <div class="review-card">
+                <h3 class="review-type">Buyer</h3>
+                <p class="review-text">
+                    <em>"Rachel Toda was amazing from start to finish. Being first time home buyers, she made the process extremely understandable and easy.</em>
+                    
+                </p>
+                <div class="reviewer-info">
+                    <p class="reviewer-name">LUKE BRANDLE</p>
+                    <div class="review-icon zillow-icon">Z</div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <h3 class="review-type">Buyer</h3>
+                <p class="review-text">
+                    <em>"Libby and Rafael aka @DMVHouseHunt were an incredible team to work with. They were super diligent and had great communication with us. </em>
+                    
+                </p>
+                <div class="reviewer-info">
+                    <p class="reviewer-name">AMY M - YELP</p>
+                    <div class="review-icon yelp-icon">★</div>
+
+                </div>
+            </div>
+            
+            <div class="review-card">
+                <h3 class="review-type">Buyer</h3>
+                <p class="review-text">
+                    <em>"Libby Bish and Rafael Melo were exceptional and I couldn't offer a stronger recommendation for any realtor I've ever worked with (and this is the 6th home I've purchased).</em>
+                    
+                </p>
+                <div class="reviewer-info">
+                    <p class="reviewer-name">BRAD ERICKSON - GOOGLE</p>
+                    <div class="review-icon google-icon">G</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <p class="contact-intro">
+                The Luxurious Homes Team has helped thousands of families buy or sell their home in VA, DC, & MD. 
+                Get in touch with us to us using the form below and hear back within 24 hours!
+            </p>
+            
+            <h2 class="contact-title">GOT A QUESTION? WE ARE AVAILABLE!</h2>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Enter your name ..." required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your email address ..." required>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" placeholder="Your phone number ..." required>
+                    </div>
+                    <div class="form-group">
+                        <select id="reason" name="reason" required>
+                            <option value="" disabled selected>Reason for contact ...</option>
+                            <option value="buying">Buying a Home</option>
+                            <option value="selling">Selling a Home</option>
+                            <option value="consultation">Free Consultation</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group full-width">
+                        <select id="source" name="source" required>
+                            <option value="" disabled selected>How did you hear about us?</option>
+                            <option value="google">Google Search</option>
+                            <option value="social">Social Media</option>
+                            <option value="referral">Friend/Family Referral</option>
+                            <option value="website">Website</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <textarea id="message" name="message" rows="6" placeholder="Your message ..." required></textarea>
+                </div>
+                
+                <div class="form-footer">
+                    <p class="form-terms">
+                        By entering your information and clicking "Submit" you agree to our 
+                        <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a> 
+                        and that you may be contacted by phone, text message and email about your inquiry.
+                    </p>
+                    <button type="submit" class="submit-btn">SUBMIT INQUIRY</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Luxurious Homes</h3>
+                <p>Your trusted partner in finding the perfect luxury home in VA, DC, & MD.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#features">Featured Properties</a></li>
+                    <li><a href="#reviews">Client Reviews</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li>📞 Phone: (703) 609-5183</li>
+                    <li>✉ Email: info@luxurioushomes.com</li>
+                    <li>📍 VA, DC & MD Area</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="https://www.facebook.com" aria-label="Facebook" target="_blank" rel="noopener noreferrer">f</a>
+                    <a href="https://www.twitter.com" aria-label="Twitter" target="_blank" rel="noopener noreferrer">𝕏</a>
+
+                    <a href="https://www.linkedin.com" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">in</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Luxurious Homes. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+        </div>
+    </footer>
+
+    <div id="scheduleModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2>Schedule a Consultation</h2>
+            <p>Ready to find your dream home? Schedule a free consultation with our expert team!</p>
+            
+            <form class="modal-form" id="scheduleForm">
+                <div class="modal-form-group">
+                    <input type="text" id="modal-name" placeholder="Your Name *" required>
+                </div>
+                <div class="modal-form-group">
+                    <input type="email" id="modal-email" placeholder="Your Email *" required>
+                </div>
+                <div class="modal-form-group">
+                    <input type="tel" id="modal-phone" placeholder="Your Phone *" required>
+                </div>
+                <div class="modal-form-group">
+                    <select id="modal-time" required>
+                        <option value="" disabled selected>Preferred Time</option>
+                        <option value="morning">Morning (9AM - 12PM)</option>
+                        <option value="afternoon">Afternoon (12PM - 5PM)</option>
+                        <option value="evening">Evening (5PM - 8PM)</option>
+                    </select>
+                </div>
+                <div class="modal-form-group">
+                    <textarea id="modal-message" placeholder="Additional Notes (Optional)" rows="3"></textarea>
+                </div>
+                <button type="submit" class="modal-submit-btn">CONFIRM APPOINTMENT</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
